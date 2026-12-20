@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT DETAIL | DEPT. OF INTERIOR ARCHITECTURE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/projects-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-en">HONGIN KANG</span>
+        <span class="brand-ko">실내건축학과 포트폴리오 아카이브</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        MENU
+      </button>
+
+      <nav id="nav-links" class="nav-links" aria-label="주 메뉴">
+        <a class="nav-link" href="index.html">INDEX</a>
+        <a class="nav-link is-active" href="projects.html">PROJECTS</a>
+        <a class="nav-link" href="about.html">ABOUT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="project-detail-root">
+    <!-- Detail Header -->
+    <section class="detail-header">
+      <div class="container">
+        <a class="back-link" href="projects.html">← ALL PROJECTS</a>
+        <div id="detail-meta" class="detail-meta-strip"></div>
+        <h1 id="detail-title-en" class="detail-title-en">PROJECT TITLE</h1>
+        <p id="detail-title-ko" class="detail-title-ko">작품 국문 제목</p>
+      </div>
+    </section>
+
+    <!-- Key Visual -->
+    <section class="detail-hero-visual">
+      <div id="detail-hero-visual" class="container"></div>
+    </section>
+
+    <!-- Architectural Specs & Concept -->
+    <section>
+      <div class="container">
+        <div class="detail-body-grid">
+          <aside class="detail-specs">
+            <span class="meta-label" style="display: block; margin-bottom: 14px;">ARCHITECTURAL SPECS</span>
+            <div id="detail-specs" class="spec-table"></div>
+          </aside>
+
+          <article class="detail-concept">
+            <span class="meta-label">DESIGN CONCEPT &amp; NARRATIVE</span>
+            <h2 class="detail-concept-heading">SPATIAL STATEMENT</h2>
+            <p id="detail-summary" class="detail-lead"></p>
+            <p id="detail-description" class="detail-description"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spatial Gallery -->
+    <section class="detail-gallery-section">
+      <div class="container">
+        <span class="meta-label">DRAWINGS &amp; PHOTOGRAPHY</span>
+        <h2 class="section-title" style="margin-top: 8px;">PROJECT GALLERY</h2>
+        <div id="detail-gallery"></div>
+      </div>
+    </section>
+
+    <!-- Prev / Next Navigation -->
+    <nav class="detail-nav-bar" aria-label="이전 및 다음 프로젝트">
+      <a id="detail-prev" class="detail-nav-link" href="projects.html">
+        <span class="meta-label">← PREV PROJECT</span>
+        <span class="detail-nav-title">PREVIOUS</span>
+      </a>
+      <a id="detail-next" class="detail-nav-link detail-nav-link--next" href="projects.html">
+        <span class="meta-label">NEXT PROJECT →</span>
+        <span class="detail-nav-title">NEXT</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-en">DEPT. OF INTERIOR ARCHITECTURE</span>
+        <span class="meta-label">© 2026 INTERIOR ARCHITECTURE PORTFOLIO ARCHIVE</span>
+      </div>
+      <div class="footer-meta">
+        <a class="meta-label" href="projects.html">ARCHIVE</a>
+        <a class="meta-label" href="about.html">ABOUT</a>
+        <button id="back-to-top" class="back-to-top" type="button">BACK TO TOP ↑</button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
